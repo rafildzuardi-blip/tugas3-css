@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layout Tugas</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      background-color: #4CAF50;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #333;
+      color: white;
+      padding: 10px 20px;
+    }
+
+    nav .logo {
+      font-weight: bold;
+    }
+
+    nav .menu a {
+      color: white;
+      margin-left: 15px;
+      text-decoration: none;
+    }
+
+    section {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 20px;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+
+    article {
+      background-color: #ddd;
+      padding: 15px;
+    }
+
+    aside {
+      background-color: #bbb;
+      padding: 15px;
+    }
+
+    footer {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Header</h1>
+  </header>
+
+  <nav>
+    <div class="logo">Logo</div>
+    <div class="menu">
+      <a href="index.html">Home</a>
+      <a href="profile.html">Profile</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <section>
+    <article>
+      <h2>Artikel</h2>
+      <p>Ini adalah isi artikel. Anda bisa menambahkan teks, gambar, atau tabel di sini.</p>
+    </article>
+
+    <aside>
+      <h3>Aside</h3>
+      <p>Ini adalah bagian samping (sidebar). Bisa digunakan untuk info tambahan.</p>
+    </aside>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Layout Tugas - Pemrograman Web I</p>
+  </footer>
+
+</body>
+</html>
